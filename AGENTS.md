@@ -18,9 +18,11 @@ conversation or from being the first agent launched.
 
 ## Repository expertise and work discovery
 
-The repository-specialist method is a proposal in
-[#55](https://github.com/afewell-hh/bounded-agent-workflow/issues/55), effective only after
-recorded operator adoption of the reviewed revision; the existing baseline governs until then.
+The repository-specialist method is adopted for BAW at reviewed revision
+`cda1c4521f1717037c8fb3f5a4f8c7fed1791cfc` under the
+[recorded operator decision](https://github.com/afewell-hh/bounded-agent-workflow/issues/55#issuecomment-7895482152),
+integrated by [#56](https://github.com/afewell-hh/bounded-agent-workflow/pull/56).
+Each other repository requires its own adoption; this supplies no automatic dispatch.
 Read [this repository's profile](docs/operator/repository-profile.md) and the
 [repository/project coordination method](workflow/repository-coordination.md).
 Before execution, locate the assigned project, its current GitHub plan/task, authority,

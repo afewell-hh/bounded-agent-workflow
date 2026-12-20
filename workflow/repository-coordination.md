@@ -1,9 +1,12 @@
 # Repository specialists and GitHub work management
 
-**Status: proposed in [#55](https://github.com/afewell-hh/bounded-agent-workflow/issues/55).
-Effective for BAW only after a recorded operator adoption decision identifies the
-reviewed revision. Independent source review or merge alone is not that decision.
-Each other repository requires its own adoption; the existing baseline governs meanwhile.
+**Status:** adopted for BAW at reviewed revision
+`cda1c4521f1717037c8fb3f5a4f8c7fed1791cfc` by the
+[recorded operator decision](https://github.com/afewell-hh/bounded-agent-workflow/issues/55#issuecomment-7895482152),
+integrated by [#56](https://github.com/afewell-hh/bounded-agent-workflow/pull/56) as
+`992011ee9069bfa8cd0e6fa10b666441e81fb3b2`.
+Each other repository requires its own adoption. Independent review or merge alone
+is not an adoption decision; this method grants no scope or execution allowance.
 
 Audience: repository leads, assigned specialists, workers and reviewers. This is a
 manual operating method for adopted repositories. It does not create persistent agents,

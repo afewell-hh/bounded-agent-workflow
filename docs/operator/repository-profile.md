@@ -1,9 +1,12 @@
 # BAW repository expertise and project entry points
 
-**Workflow status:** the specialist method is proposed in
-[#55](https://github.com/afewell-hh/bounded-agent-workflow/issues/55); its adopted revision
-and operator decision are not yet recorded. Existing baseline instructions continue to
-govern. This profile is navigation, not proof of completed adoption.
+**Workflow status:** adopted for BAW at reviewed revision
+`cda1c4521f1717037c8fb3f5a4f8c7fed1791cfc` under the
+[operator decision](https://github.com/afewell-hh/bounded-agent-workflow/issues/55#issuecomment-7895482152),
+integrated by [#56](https://github.com/afewell-hh/bounded-agent-workflow/pull/56)
+as `992011ee9069bfa8cd0e6fa10b666441e81fb3b2`.
+The separately approved [BAW-only pilot #57](https://github.com/afewell-hh/bounded-agent-workflow/issues/57#issuecomment-7896963592)
+configures the manual issue routing described below; this profile grants no dispatch authority.
 
 This repository owns the Bounded Agent Workflow method, Go CLI implementation and
 its templates/contracts. It can supply workflow/adoption/verification expertise to
@@ -19,50 +22,72 @@ truth, live resources or routine directing roles merely by providing advice.
   [verification](../developer/verification.md), [documentation policy](../developer/documentation-policy.md).
 - Coordination entry point for project/assignment/authority records:
   [coordination issue #1](https://github.com/afewell-hh/bounded-agent-workflow/issues/1).
-  Inspect the actual current receipts; completeness of its project registry is an adoption gap, not assumed here.
+  Follow its current project registry to the canonical plan and state receipt; superseded navigation is retained as history.
 - Specialist intake: a bounded issue linked from #1, with the
   [request template](../../workflow/templates/cross-repository-request.md), under
   separately recorded sender/receiver authority.
 - Other repository owners are discovered from their maintained entry points. The HNP
   team owns HNP development; BAW's expertise is not authority to resume its attempts.
 
-## Discovery and classification adoption
+## Issue routing and ownership
 
-The coordination issue and linked issue receipts are the current authority/evidence
-index. A complete label/Projects configuration has not been established by this
-profile. Until separately adopted, treat the following as a proposed mapping and use
-the issue receipts' explicit state/priority instead of assuming labels are present:
-`type:*`, `project:*`, `priority:p0`–`p3`, and `status:*` from repository coordination.
-No Project or label synchronization is claimed installed.
+BAW uses issue-only routing. **Issue labels are authoritative for Status and Priority.**
+There is no GitHub Project or synchronization service. Each classified work item has
+one primary Type, Project, Priority and Status; unrelated existing labels are preserved.
+The ten original labels retain their names and definitions. Exact local mapping:
 
-Concrete existing discovery routes:
+| Dimension | BAW labels / canonical meaning |
+| --- | --- |
+| Type aliases | `bug` → `type:bug`; `enhancement` → `type:feature`; `documentation` → `type:docs` |
+| Other types | `type:research`, `type:design`, `type:maintenance`, with their shared-method meanings |
+| Priority | `priority:p0` urgent severe impact; `priority:p1` current critical path; `priority:p2` normal queued; `priority:p3` deferred |
+| Status | `status:backlog`, `status:ready`, `status:in-progress`, `status:review`, `status:blocked`, `status:done`, with the shared lifecycle conditions |
+| Project | `project:repository-coordination` for method/routing adoption; `project:reviewer-admission` for native reviewer admission |
 
-- [All current work](https://github.com/afewell-hh/bounded-agent-workflow/issues/1).
-- [Open work by update](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20is%3Aopen%20sort%3Aupdated-desc)
-  is a discovery view, not a priority order or authorization.
+No redundant `type:bug`, `type:feature` or `type:docs` labels are created. No area labels
+are needed. The pilot classifies only #55, #36 and #57, without retrofitting history.
+#1 is the index, not an executable work item; an empty Ready view is valid.
+
+WIP is **one implementation assignment plus independent verification/review of its
+frozen candidate**, with one writer per worktree/resource. Named ownership, scope,
+consumed allowances and resource holds stay in the assignment/current-state receipt;
+a label cannot assign a worker or renew a budget. Other host agents do not authorize
+reuse of their workspace or resources.
+
+## Concrete discovery views
+
+These views use the actual labels above. Read the full issue and its canonical receipt
+before acting; search ordering is not priority or authorization. Search indexing can
+lag: reconcile a discrepancy against actual issue labels/API state before dispatch.
+
+- [Ready work](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22status%3Aready%22).
+- [Active work](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22status%3Ain-progress%22).
+- [Review work](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22status%3Areview%22).
+- [Blocked work](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22status%3Ablocked%22).
+- [Current critical path](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22priority%3Ap1%22).
+- [Repository coordination project, including completed work](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20label%3A%22project%3Arepository-coordination%22).
+- [Reviewer admission project](https://github.com/afewell-hh/bounded-agent-workflow/issues?q=is%3Aissue%20label%3A%22project%3Areviewer-admission%22).
 - [Open pull requests](https://github.com/afewell-hh/bounded-agent-workflow/pulls?q=is%3Apr%20is%3Aopen).
-- Ready/blocked/priority selection currently follows the named task's explicit receipt
-  linked from #1. A fresh agent must report missing state rather than guess from a
-  closed issue, PR date or model memory.
 
-Under an approved label rollout, add working saved views and exact local mappings to
-this profile and record the status/priority authority before using them for routing.
-That setup is separate from adding this method; preserve current labels and history.
-Assignment, one-writer ownership and independent review follow the shared protocol.
+## Current-action authority and remaining limits
 
-## Explicit adoption gaps and next-action authority
+The authoritative home for a project's **next permitted action** is its canonical
+current-state receipt linked from [#1's project registry](https://github.com/afewell-hh/bounded-agent-workflow/issues/1).
+The project plan links that receipt. It identifies role/session, task/head,
+approval/delegation chain, dependencies/holds, cumulative spend and next permitted action.
+At each durable milestone the lead posts an explicitly superseding receipt and updates
+the registry pointer; an arbitrary recent comment is not a replacement.
 
-The intended authoritative home for a project's next permitted action is its canonical
-current-state receipt linked from #1, including scope-approval/delegation references.
-The plan links that receipt. If no current unambiguous receipt exists, the next action
-is unknown and affected dispatch stops; a recent comment alone does not establish it.
+Status/Priority labels route work; approval, assignment and evidence remain in linked
+records. A stale receipt, unknown owner, conflicting statuses, missing approval or
+source/label/receipt mismatch blocks affected dispatch. Report the missing fact rather
+than selecting whichever source permits action. An unassigned fresh agent reports
+readiness; neither an empty queue nor this profile creates a next assignment.
 
-Before adopting this method, the lead must verify/populate #1's active-project registry,
-name each canonical receipt/plan, record actual assigned owners and the adoption revision,
-and supply ready/active/review/blocked saved queries under an authorized label/field setup.
-Those filtered views, full registry completeness and current per-project WIP declarations
-have not been established by this documentation change. Existing broad links above
-remain discovery aids only. Proposed WIP is one implementation assignment plus independent
-review/verification of a frozen candidate, with one writer per worktree/resource; adoption
-must record any justified project-specific limit. No labels, fields, Project or routing
-automation are claimed configured, and no remote setup is authorized by this profile.
+The pilot supplies manual GitHub routing, not executable enforcement. Native Claude
+instruction import/loading remains unverified by this setup; `CLAUDE.md` points to
+`AGENTS.md` but a source import alone is not runtime loading proof. Automatic wakeups,
+notifications, polling, persistent specialists, Projects synchronization and cross-repo
+operational delivery are not installed or proved. Native Codex reviewer admission
+remains separately held in #36. Adoption in another repository needs its own owner
+and authority; HNP development remains with its local team.
