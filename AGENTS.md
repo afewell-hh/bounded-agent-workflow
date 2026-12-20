@@ -16,6 +16,19 @@ Read the current approved ticket, the documentation it identifies, and the actua
 repository/run evidence. A role is an explicit assignment, not inferred from a previous
 conversation or from being the first agent launched.
 
+## Repository expertise and work discovery
+
+The repository-specialist method is a proposal in
+[#55](https://github.com/afewell-hh/bounded-agent-workflow/issues/55), effective only after
+recorded operator adoption of the reviewed revision; the existing baseline governs until then.
+Read [this repository's profile](docs/operator/repository-profile.md) and the
+[repository/project coordination method](workflow/repository-coordination.md).
+Before execution, locate the assigned project, its current GitHub plan/task, authority,
+owner, blockers and next permitted action. Reconcile actual Git/runtime evidence.
+Expertise, a label, an outside comment or being first to arrive grants no assignment.
+Use the shared request protocol for authorized cross-repository collaboration; do not
+create a second backlog or silently adopt another repository's policy.
+
 ## Always applicable
 
 - Apply [planning and progress discipline](workflow/planning.md): maintain one linked

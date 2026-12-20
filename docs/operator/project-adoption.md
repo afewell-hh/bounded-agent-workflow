@@ -1,8 +1,9 @@
 # Adopt the workflow in an existing or new application
 
 **Available now:** an agent-assisted, manually approved procedure. There is no automatic
-`baw init`, environment installer, or project migrator; the toolkit's only implemented
-command is the read-only [`baw inspect`](inspect.md), which grants no authority.
+`baw init`, environment installer, or project migrator. [`baw inspect`](inspect.md)
+supports read-only discovery and grants no authority.
+See the [README](../../README.md) for the complete implemented-command inventory.
 This guide is for application projects. To develop the BAW tool itself, use
 [the manual bootstrap](manual-workflow.md) instead.
 
@@ -86,6 +87,22 @@ Record approvals, current findings, and recovery details in the adoption issue; 
 only reusable technical knowledge in the source repository. No parallel local backlog.
 Do not retrofit all historical issues or create ADRs for every old implementation choice.
 Document material current decisions honestly, including unknown rationale where needed.
+
+## Adopt repository expertise and work discovery
+
+Use [repository coordination](../../workflow/repository-coordination.md) and its
+[profile template](../../workflow/templates/repository-profile.md). Inventory existing
+projects, issue/label/field vocabulary and ownership before adding anything. Link one
+GitHub project registry and the per-project plan/current task from native entry points;
+record the authoritative status and priority representations, concrete discovery queries
+and cross-repository request intake. Map existing conventions rather than bulk relabeling.
+
+Keep AGENTS.md and the actual CLAUDE.md loading route consistent. Demonstrate that a fresh
+assigned agent can find its project, applicable authority, actual candidate, blockers and
+next permitted action; include a stale/unknown-owner and unapproved-task case. Missing
+access or unconfigured labels/Projects is an explicit readiness gap, not inferred state.
+Label/Project/automation provisioning and cross-repository rollout require their named
+setup authority; updating BAW's own docs does not adopt its rules in another repository.
 
 ## Configure access once, without changing account topology
 

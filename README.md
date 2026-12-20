@@ -28,7 +28,11 @@ controller, release, installed plugin or configured application. Other `baw` com
 examples remain proposed interfaces, not available commands.
 
 The intended product combines a lightweight, human-gated development method with one
-standalone Go executable. It coordinates subscription-authenticated native Codex and
+standalone Go executable. Repositories can serve as expertise boundaries, with bounded
+specialist collaboration through linked GitHub issues. The manual
+[repository coordination method](workflow/repository-coordination.md) defines work
+discovery, project/label conventions and peer requests; automated multi-repository
+dispatch is not implemented. The planned executable coordinates subscription-authenticated native Codex and
 Claude Code tools without creating another project-management system.
 
 Use [planning and progress discipline](workflow/planning.md) and the
@@ -86,6 +90,7 @@ Do not overlay this tooling seed or silently replace a project's governing polic
 | Need | Canonical location |
 |---|---|
 | Operate manually, bootstrap, or recover | [Manual workflow](docs/operator/manual-workflow.md) |
+| Find repository expertise, projects and next permitted work | [Repository profile](docs/operator/repository-profile.md), [coordination method](workflow/repository-coordination.md) |
 | Adopt an existing/new application | [Project adoption](docs/operator/project-adoption.md) |
 | Configure development, previews, and shared labs | [Execution environments](docs/developer/execution-environments.md) |
 | Inspect a repository's state read-only | [`baw inspect`](docs/operator/inspect.md) |

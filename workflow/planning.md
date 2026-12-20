@@ -4,6 +4,14 @@ Audience: leads, workers and independent reviewers. Use this procedure to keep b
 work connected to an observable product outcome. These are manual responsibilities;
 the existing BAW commands do not enforce plan freshness or select work.
 
+## Repository discovery
+
+Use [repository coordination](repository-coordination.md) to index multiple projects,
+expertise, state/priority sources, claim ownership and peer dependencies. A registry is
+an index; each project still has one delivery plan. Its current-state receipt names the
+next permitted task or an explicit blocker, so fresh agents do not infer work from an
+old conversation, board order or the most recent comment.
+
 ## One shared delivery plan
 
 Keep one current, versioned plan in a GitHub issue, linked from the coordination issue.

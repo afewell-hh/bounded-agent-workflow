@@ -3,6 +3,10 @@
 Keep the filled plan in GitHub. For a small task, embed it in the work item.
 Revision / date / lead / authority and coordination links:
 Independent plan reviewer / review receipt:
+Owning repository / project registry / primary project label or mapped field:
+Authoritative state and priority locations / optional Project views:
+Canonical current-state receipt (authority for next permitted action) / concrete discovery queries / WIP limit:
+Cross-repository tasks/dependencies / request IDs / program integration acceptance owner:
 
 ## North star and acceptance
 
@@ -40,7 +44,7 @@ Unresolved blockers, holds and decisions:
 Last independent challenge / findings / disposition:
 Last progress review / next review target:
 Missed targets or drift triggers / task-relevance review / revised forecast or course:
-Decision: continue / change / escalate; next action and owner:
+Decision: continue / change / escalate; link canonical receipt for next task/approval chain/owner or blocker (do not duplicate its editable next action):
 
 Preserve revision history in linked comments. A revision is not scope approval,
 budget renewal, gate waiver or release authority.
