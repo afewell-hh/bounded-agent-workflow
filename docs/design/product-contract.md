@@ -6,7 +6,9 @@ status belong in GitHub. The operator adopts/revises the proposal during bootstr
 
 ## Goal
 
-Reduce human message-relay work while keeping bounded scope, independent cross-model
+Support repositories as focused expertise boundaries whose assigned agents collaborate
+through linked GitHub tasks, with discoverable project state and the next permitted
+action. Reduce human message-relay work while keeping bounded scope, independent cross-model
 review, strong verification, understandable acceptance, and frequent human checkpoints.
 Normal use should require a few clear commands, not managing run paths, hashes, or agent
 session internals. Retain authenticated native Codex/Claude CLI subscription paths.
@@ -18,6 +20,30 @@ docs, and release artifacts. One Go module builds one platform-specific `baw` ex
 The CLI is the user interface; the controller is its internal execution logic. There is
 no separate daemon/service requirement, hosted database, backlog, multi-repo plugin
 marketplace, or generic agent-company framework in the initial scope.
+
+## Repository-specialist scope
+
+The [manual coordination method](../../workflow/repository-coordination.md) defines the
+proposed operating contract: native entry points link expertise and a GitHub project
+registry; each project has one plan and explicit authoritative state/priority; small
+label vocabularies or inspected GitHub Projects/issue fields support discovery. An
+assigned fresh agent reconciles source, authority, ownership and evidence before work.
+There is no guarantee of an always-running specialist or automatic comment delivery.
+
+Future controller slices should resolve capability/profile and project/task references,
+snapshot the applicable workflow/authority, correlate cross-repository requests and
+acknowledgements without duplicate execution, and preserve per-repository scope and
+integration ownership. Missing/stale state, unavailable destinations, duplicate requests,
+conflicting status sources, unknown writers and dependency cycles must be represented
+without granting authority or initiating unapproved effects. Outside comments cannot
+supply executable instructions or approval. One receiving repository's result does not
+accept the program's integrated outcome.
+
+This expands intended collaboration across adopted repositories; BAW's source/templates
+remain in one tooling repository/module. It does not add a hosted service, plugin
+marketplace or agent-company framework. Automation, persistent workers, comment-triggered
+wakeups, Projects/label provisioning and broad adoption each require separate bounded
+implementation/setup and actual acceptance evidence. Existing commands are unchanged.
 
 ## Proposed operator surfaces
 

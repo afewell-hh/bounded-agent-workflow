@@ -22,6 +22,15 @@ Keep proposals separate from accepted decisions and verified observations. A sum
 must name its sources and last verified code/run revision. Material scope changes need
 renewed approval. Do not mutate a frozen ticket body as a progress mechanism.
 
+## Repository expertise and project routing
+
+Apply [repository coordination](repository-coordination.md) within each repository's
+adopted scope. Entry points expose expertise, a GitHub project registry and one state/
+priority source per dimension. The assigned role follows the linked current task and
+actual evidence; expertise and task metadata never grant authority. Cross-repository
+requests need sender/receiver authority, acknowledgement, stable identity and integrated
+acceptance, with no implicit worker wakeup or cross-repository mutation permission.
+
 ## Normal lifecycle
 
 1. The lead prepares one phase/ticket with enough context for a new agent.
